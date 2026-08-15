@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>นโยบายความเป็นส่วนตัว บขส. บาร์</title>
+<style>
+  :root {
+    --paper: #ECE8D9;
+    --card: #FBF9F2;
+    --ink: #20302A;
+    --ink-soft: #4A5C53;
+    --line: #C9C1A4;
+    --accent: #F15002;
+    --accent-ink: #FFFFFF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #1A1712;
+      --card: #221E17;
+      --ink: #EDE8DC;
+      --ink-soft: #B3A98F;
+      --line: #3A3428;
+      --accent: #FF7A3D;
+      --accent-ink: #1A1712;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #1A1712;
+    --card: #221E17;
+    --ink: #EDE8DC;
+    --ink-soft: #B3A98F;
+    --line: #3A3428;
+    --accent: #FF7A3D;
+    --accent-ink: #1A1712;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.65;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 56px 24px 96px;
+  }
+
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .mark {
+    width: 40px;
+    height: 40px;
+    border-radius: 9px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 17px;
+    flex-shrink: 0;
+  }
+  .brand-name { font-weight: 800; font-size: 15px; }
+
+  h1 {
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 6px;
+    text-wrap: balance;
+  }
+  .updated { font-size: 13.5px; color: var(--ink-soft); margin: 0 0 40px; }
+
+  h2 {
+    font-size: 17px;
+    font-weight: 800;
+    margin: 0 0 12px;
+    padding-top: 32px;
+    border-top: 1px solid var(--line);
+  }
+  section:first-of-type h2 { padding-top: 0; border-top: none; }
+
+  p { font-size: 15px; margin: 0 0 12px; max-width: 62ch; }
+  ul { margin: 0 0 12px; padding-left: 22px; }
+  li { font-size: 15px; margin-bottom: 8px; max-width: 60ch; }
+  li:last-child { margin-bottom: 0; }
+  strong { font-weight: 700; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    margin: 4px 0 12px;
+  }
+  th {
+    text-align: left;
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-soft);
+    padding: 0 12px 8px 0;
+    border-bottom: 2px solid var(--line);
+  }
+  td {
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: none; }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin: 4px 0 12px;
+  }
+
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand-row">
+    <div class="mark">บ</div>
+    <div class="brand-name">บขส. บาร์</div>
+  </div>
+
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <p class="updated">แอปเช็คอินพนักงาน บขส. บาร์ · ปรับปรุงล่าสุด 15 สิงหาคม 2569</p>
+
+  <section>
+    <h2>เกี่ยวกับแอปนี้</h2>
+    <p>
+      แอปนี้เป็นเครื่องมือภายในของ บขส. บาร์ สำหรับบันทึกเวลาเข้า-ออกงานของพนักงาน คำนวณเงินเดือน และจัดการคำขอลา
+      <strong>ใช้งานเฉพาะพนักงานและผู้บริหารของ บขส. บาร์ เท่านั้น ไม่เปิดให้บุคคลภายนอกลงทะเบียนใช้งาน</strong>
+      บัญชีผู้ใช้ทุกบัญชีถูกสร้างและดูแลโดยฝ่ายบริหารของร้าน
+    </p>
+  </section>
+
+  <section>
+    <h2>ข้อมูลที่เก็บ และใช้ทำอะไร</h2>
+    <table>
+      <thead><tr><th>ข้อมูล</th><th>ใช้เพื่อ</th></tr></thead>
+      <tbody>
+        <tr><td>ชื่อ-นามสกุล, ตำแหน่ง, username</td><td>ระบุตัวตนพนักงานในระบบ</td></tr>
+        <tr><td>ตำแหน่ง GPS ขณะเช็คอิน/เช็คเอาท์</td><td>ยืนยันว่าพนักงานอยู่ ณ สถานที่ทำงานจริงตอนตอกบัตร</td></tr>
+        <tr><td>รูปถ่ายขณะเช็คอิน/เช็คเอาท์ และเอกสารประกอบการลา</td><td>ยืนยันตัวตนผู้ตอกบัตร และเป็นหลักฐานประกอบการลา</td></tr>
+        <tr><td>เวลาเข้า-ออกงาน, ประวัติการลา</td><td>คำนวณเงินเดือน ค่าล่วงเวลา และวันหยุด</td></tr>
+        <tr><td>เงินเดือนฐาน, ยอดหัก, โบนัส, คอมมิชชั่น</td><td>สรุปยอดจ่ายสุทธิรายงวด</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>ใครเข้าถึงข้อมูลได้บ้าง</h2>
+    <ul>
+      <li><strong>พนักงาน</strong> เห็นได้เฉพาะข้อมูลตอกบัตร ประวัติการลา และเงินเดือนของตัวเองเท่านั้น</li>
+      <li><strong>แอดมิน/ฝ่ายบริหาร</strong> ของ บขส. บาร์ เห็นข้อมูลของพนักงานทุกคนเพื่อจัดการเงินเดือนและอนุมัติการลา</li>
+      <li>ไม่มีการขายหรือแบ่งปันข้อมูลพนักงานให้บุคคลภายนอกเพื่อวัตถุประสงค์ทางการตลาดหรือใดๆ ทั้งสิ้น</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>การใช้งาน Google Drive</h2>
+    <div class="card">
+      <p style="margin:0">
+        แอปนี้เชื่อมต่อกับ Google Drive ของบัญชี <strong>busstationbar@gmail.com</strong> (บัญชีของร้าน) เพื่อสำเนารูปถ่ายที่ถ่ายตอนเช็คอิน/เช็คเอาท์/ยื่นลา
+        ไปเก็บไว้เป็นสำรอง แยกโฟลเดอร์ตามพนักงานแต่ละคน แอปขอสิทธิ์แบบ <strong>สร้าง/เขียนเฉพาะไฟล์ที่แอปสร้างขึ้นเอง</strong>
+        (ขอบเขต <code>drive.file</code>) เท่านั้น — <strong>ไม่มีสิทธิ์อ่านหรือแก้ไขไฟล์อื่นใดใน Google Drive ของบัญชีนี้</strong>
+        ที่แอปไม่ได้เป็นผู้สร้างขึ้นมาเอง
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>ระยะเวลาเก็บข้อมูล</h2>
+    <p>
+      ข้อมูลถูกเก็บไว้ตราบเท่าที่พนักงานยังทำงานอยู่ หรือตามระยะเวลาที่กฎหมายแรงงาน/ภาษีของไทยกำหนดให้ต้องเก็บเอกสารด้านเงินเดือน
+      หากพนักงานพ้นสภาพ ฝ่ายบริหารสามารถปิดการใช้งานบัญชี (ข้อมูลยังอยู่เพื่ออ้างอิงย้อนหลัง) หรือลบข้อมูลถาวรได้ตามความเหมาะสม
+    </p>
+  </section>
+
+  <section>
+    <h2>ความปลอดภัย</h2>
+    <ul>
+      <li>รหัสผ่านทุกบัญชีเข้ารหัสด้วย bcrypt ไม่มีการเก็บรหัสผ่านแบบข้อความธรรมดา</li>
+      <li>การเข้าถึงข้อมูลทุกจุดตรวจสอบสิทธิ์ (login + role) ที่เซิร์ฟเวอร์ ไม่ใช่แค่ซ่อนปุ่มในหน้าแอป</li>
+      <li>รูปถ่ายและเอกสารเข้าถึงได้เฉพาะเจ้าของข้อมูลและแอดมินที่ล็อกอินแล้วเท่านั้น ไม่ใช่ลิงก์สาธารณะ</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>สิทธิ์ของพนักงาน</h2>
+    <p>
+      พนักงานสามารถติดต่อฝ่ายบริหารเพื่อขอดู แก้ไข หรือขอให้ลบข้อมูลส่วนตัวของตนเองในระบบได้ตลอดเวลา
+    </p>
+  </section>
+
+  <section>
+    <h2>ติดต่อเรา</h2>
+    <p>มีคำถามเกี่ยวกับนโยบายนี้ หรือข้อมูลส่วนตัวของคุณ ติดต่อได้ที่ <strong>busstationbar@gmail.com</strong></p>
+  </section>
+
+  <footer>
+    บขส. บาร์ — นโยบายนี้ใช้กับแอปเช็คอินพนักงานภายในองค์กรเท่านั้น
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>บขส. บาร์ พนักงาน</title>
+<style>
+  :root {
+    --paper: #ECE8D9;
+    --card: #FBF9F2;
+    --ink: #20302A;
+    --ink-soft: #4A5C53;
+    --line: #C9C1A4;
+    --accent: #F15002;
+    --accent-ink: #FFFFFF;
+    --green: #3D6B4E;
+    --green-bg: #DCEBE1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #1A1712;
+      --card: #221E17;
+      --ink: #EDE8DC;
+      --ink-soft: #B3A98F;
+      --line: #3A3428;
+      --accent: #FF7A3D;
+      --accent-ink: #1A1712;
+      --green: #7BC299;
+      --green-bg: #1E3227;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #1A1712;
+    --card: #221E17;
+    --ink: #EDE8DC;
+    --ink-soft: #B3A98F;
+    --line: #3A3428;
+    --accent: #FF7A3D;
+    --accent-ink: #1A1712;
+    --green: #7BC299;
+    --green-bg: #1E3227;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6;
+  }
+
+  .wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 64px 24px 96px;
+  }
+
+  .brand-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  .mark {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: var(--accent);
+    color: var(--accent-ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .brand-name { font-weight: 800; font-size: 17px; }
+  .brand-sub { font-size: 13px; color: var(--ink-soft); margin-top: 2px; }
+
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin: 0 0 12px;
+    text-wrap: balance;
+  }
+  .lede {
+    font-size: 16px;
+    color: var(--ink-soft);
+    max-width: 52ch;
+    margin: 0 0 40px;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--green);
+    background: var(--green-bg);
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+  }
+
+  h2 {
+    font-size: 13px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+    margin: 0 0 14px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 22px 24px;
+  }
+
+  .features {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  .feature {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+  .feature .ic {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .feature .t { font-weight: 700; font-size: 15px; }
+  .feature .d { font-size: 14px; color: var(--ink-soft); margin-top: 2px; }
+
+  section { margin-bottom: 40px; }
+  p { font-size: 15px; margin: 0 0 12px; max-width: 62ch; }
+
+  .contact-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .contact-row .k { font-size: 13px; color: var(--ink-soft); }
+  .contact-row .v { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .contact-row + .contact-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+
+  footer {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand-row">
+    <div class="mark">บ</div>
+    <div>
+      <div class="brand-name">บขส. บาร์</div>
+      <div class="brand-sub">ระบบเช็คอินพนักงาน + คำนวณเงินเดือน</div>
+    </div>
+  </div>
+
+  <h1>แอปเช็คอินพนักงานภายในของ บขส. บาร์</h1>
+  <p class="lede">
+    เครื่องมือภายในสำหรับพนักงาน บขส. บาร์ ใช้ตอกบัตรเข้า-ออกงาน ยื่นคำขอลา และดูสรุปเงินเดือนของตัวเอง
+    ฝั่งแอดมินใช้จัดการพนักงานและอนุมัติคำขอ
+  </p>
+  <span class="badge">● ใช้งานเฉพาะพนักงาน บขส. บาร์ ไม่เปิดให้บุคคลทั่วไป</span>
+
+  <section>
+    <h2>แอปทำอะไรบ้าง</h2>
+    <div class="features">
+      <div class="feature">
+        <div class="ic">🕘</div>
+        <div>
+          <div class="t">ตอกบัตรเข้า-ออกงาน</div>
+          <div class="d">บันทึกเวลา พร้อมตำแหน่ง GPS และรูปถ่ายยืนยันตัวตน ณ ขณะเช็คอิน</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="ic">💰</div>
+        <div>
+          <div class="t">สรุปเงินเดือน</div>
+          <div class="d">คำนวณค่าแรง หักสาย หักลา โบนัส และค่าคอมมิชชั่นให้อัตโนมัติ</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="ic">📝</div>
+        <div>
+          <div class="t">ยื่นและอนุมัติการลา</div>
+          <div class="d">พนักงานยื่นคำขอ แอดมินอนุมัติหรือปฏิเสธได้จากแอป</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>เกี่ยวกับผู้พัฒนา</h2>
+    <div class="card">
+      <div class="contact-row">
+        <span class="k">พัฒนาโดย</span>
+        <span class="v">บขส. บาร์</span>
+      </div>
+      <div class="contact-row">
+        <span class="k">ติดต่อ</span>
+        <span class="v">busstationbar@gmail.com</span>
+      </div>
+      <div class="contact-row">
+        <span class="k">นโยบายความเป็นส่วนตัว</span>
+        <span class="v"><a href="privacy.html" style="color:inherit">ดูหน้า Privacy Policy</a></span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    บขส. บาร์ — เครื่องมือใช้งานภายในองค์กรเท่านั้น
+  </footer>
+</div>
+</body>
+</html>
